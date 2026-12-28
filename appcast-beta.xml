@@ -1,6 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-<channel>
+<?xml version="1.0" encoding="utf-8"?><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel><item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <title>1.0.0</title>
+            <pubDate>Mon, 28 Dec 2026 07:18:36 +0000</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/SijongKim93/MacFullurry-releases/releases/download/v1.0.0/MacFullurry-1.0.0.dmg" length="6139916" type="application/octet-stream" sparkle:edSignature="Ort8pLBrV7hm2sK9I8FAgDRWGmTmNY/tLcWAURHO0LrBp4JUIRDwZo+U1eyquesYkTjorF2Tg+ckU1Gz877zCA=="/>
+        </item>
 <title>MacFullurry Beta</title>
 </channel>
 </rss>
